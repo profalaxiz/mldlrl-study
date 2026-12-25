@@ -11,15 +11,6 @@
 - **Mistakes I made**
 - **Papers I read with my own summaries** 
 
-## Objectives
-
-- Understand the mathematical foundations behind learning algorithms.
-- Implement core algorithms from scratch.
-- Explore and compare implementations using established ML frameworks.
-- Develop intuition through experimentation and visualization.
-- Document misconceptions, challenges, and lessons learned.
-- Build a strong foundation for future AI research and engineering projects.
-
 ## Repo structure
 
 | Directory | Content |
